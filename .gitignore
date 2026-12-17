@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# logs & temp
+*.log
+npm-debug.log*
+.turbo/
+tmp_*/
+
+# editor & os
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
